@@ -123,6 +123,49 @@ Raw patient records and patient-level derived datasets are not included in this 
 MIMIC-IV:
 https://physionet.org/content/mimiciv/3.1/
 
+
+## Repository Structure
+
+```text
+clinical-data-analytics/
+├── README.md
+├── .gitignore
+├── requirements.txt
+├── clinical_data_visualization.ipynb
+└── sql/
+    ├── cohort_analysis.sql
+    └── visualization_query_notes.md
+```
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ashka-pandya/clinical-data-analytics.git
+cd clinical-data-analytics
+pip install -r requirements.txt
+```
+
+### SQL Analysis
+
+The cohort analysis script contains ten analytical queriesreconstructed from the original project presentation.
+
+Run the script in an authorized Google BigQuery environmentwith approved MIMIC-IV access.
+
+### Visualization
+
+Open `clinical_data_visualization.ipynb` in Google Colab.
+
+Prepare the required aggregate CSV inputs privately usingthe methodology described in `sql/visualization_query_notes.md`.
+
+### Reproducibility Note
+
+The reconstructed cohort SQL has not been re-executed againstthe credentialed dataset. The original visualization extractionqueries and CSV exports are not included.
+
+Reported findings reflect the original academic analysis.
+
+
 ## Disclaimer
 
 This project is intended for academic research and educational purposes. The analyses are descriptive and are not intended to support individual clinical decisions.
